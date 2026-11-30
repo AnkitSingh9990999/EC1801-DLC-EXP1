@@ -84,6 +84,6 @@ The waveform should agree with the truth table.
 <img width="1920" height="1080" alt="Screenshot 2026-11-30 074410" src="https://github.com/user-attachments/assets/c8e67a72-c2d4-4b46-aefc-f3e1502aea55" />
 
 
-Result
+## Result
 Thus, the Boolean function was minimized, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
 
